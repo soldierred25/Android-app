@@ -1,0 +1,6 @@
+{
+  "name": "Bargeh",
+  "description": "Offline bilingual Persian and English notepad with checklists, pastel cards, and label organization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
